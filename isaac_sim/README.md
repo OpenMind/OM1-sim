@@ -1,6 +1,6 @@
 # Unitree Isaac Sim (isaac_sim)
 
-This repository contains the ROS 2 Isaac Sim script for Unitree robots (G1 and GO2). It provides a complete simulation environment compatible with the OM1-ros2-sdk, including mapping and navigation capabilities
+This repository contains the ROS 2 Isaac Sim script for Unitree robots (G1 and GO2). It provides a complete simulation environment compatible with the OM-ros2-sdk, including mapping and navigation capabilities
 
 ## Features
 - **Isaac Sim**: Realistic physics simulation of Unitree robots (G1 and GO2).

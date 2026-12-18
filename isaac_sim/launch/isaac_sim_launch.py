@@ -48,7 +48,7 @@ def _detect_cyclonedds_interface() -> str:
 
 def generate_launch_description():
     """
-    Launch file for Isaac Sim simulation with OM1 (OM1-ros2-sdk layout).
+    Launch file for Isaac Sim simulation with OM1 (OM-ros2-sdk layout).
 
     Launches:
       1. Isaac Sim (run.py) in its own Python venv
@@ -62,7 +62,7 @@ def generate_launch_description():
     """
     # --- Paths ----------------------------------------------------------------
 
-    # Resolve OM1-ros2-sdk workspace root.
+    # Resolve OM-ros2-sdk workspace root.
     _this_dir = os.path.dirname(os.path.abspath(__file__))
     workspace_root = _this_dir
     for _ in range(8):
