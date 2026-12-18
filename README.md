@@ -1,4 +1,4 @@
-# OM1-sim
+# OM-sim
 
 Simulation packages for Unitree robots, designed to work with [OM1](https://github.com/OpenMind/OM1).
 
@@ -46,7 +46,7 @@ sudo apt update && sudo apt install zenoh-bridge-ros2dds
 
 # Build
 source /opt/ros/humble/setup.bash
-cd OM1-sim
+cd OM-sim
 colcon build --symlink-install
 source install/setup.bash
 ```
@@ -109,7 +109,7 @@ uv run src/run.py go2_sim_autonomy
 
 ```bash
 source /opt/ros/humble/setup.bash
-cd OM1-sim
+cd OM-sim
 rosdep update
 rosdep install --from-paths . --ignore-src -r -y
 colcon build
@@ -118,7 +118,7 @@ colcon build
 **Step 2: Install Isaac Sim** (in a separate Python 3.11 venv):
 
 ```bash
-cd OM1-sim/isaac_sim
+cd OM-sim/isaac_sim
 
 uv venv --python 3.11 --seed env_isaacsim
 source env_isaacsim/bin/activate
@@ -222,7 +222,7 @@ These are passed directly if running `run.py` manually (advanced usage):
 ## Repository Structure
 
 ```
-OM1-sim/
+OM-sim/
 ├── gazebo_sim/           # Gazebo simulation packages
 │   ├── go2_sim/          # Launch, sport API bridge, battery mock
 │   ├── go2_description/  # URDF, meshes, worlds

@@ -20,7 +20,7 @@ def generate_launch_description():
     """
     Generate the launch description for Go2 robot Gazebo simulation.
 
-    This is a simplified launch file for OM1-sim that includes:
+    This is a simplified launch file for OM-sim that includes:
     - Gazebo simulation with Go2 robot
     - CHAMP quadruped controller
     - Topic remapping nodes (go2_remapping, go2_sport, go2_lowstate)
